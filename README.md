@@ -45,3 +45,6 @@ python 03_estrai_battiti.py
 python 04_addestra_modello.py
 python 05_valutazione_pazienti_nuovi.py
 ```
+
+## CardioScope
+[Open CardioScope](cardioscope/index.html), an in-browser ECG viewer for CSV/TXT files. Data is processed locally in your browser; this tool is not for diagnosis.
